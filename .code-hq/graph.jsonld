@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "task:1763258378039",
+      "@type": "Task",
+      "title": "Setup: API routes to read parent graph.jsonld",
+      "description": "Create server/api/graph/index.get.ts to read ../../graph.jsonld and expose tasks, notes, people as JSON endpoints",
+      "status": "in-progress",
+      "priority": "high",
+      "estimatedHours": 2,
+      "tags": [],
+      "createdAt": "2025-11-16T01:59:38.038Z",
+      "updatedAt": "2025-11-16T02:30:42.755Z"
+    },
+    {
+      "@id": "task:1763258385325",
+      "@type": "Task",
+      "title": "Setup: Task store with Pinia",
+      "description": "Create stores/tasks.ts with fetchTasks, updateTask, and real-time sync composable",
+      "status": "todo",
+      "priority": "high",
+      "estimatedHours": 1,
+      "tags": [],
+      "createdAt": "2025-11-16T01:59:45.325Z",
+      "updatedAt": "2025-11-16T01:59:45.325Z"
+    },
+    {
+      "@id": "task:1763258392857",
+      "@type": "Task",
+      "title": "Page: Dashboard home with project stats",
+      "description": "Create pages/index.vue with task statistics, charts (ApexCharts), and active timer widget. Show completion %, time tracking, team activity",
+      "status": "todo",
+      "priority": "high",
+      "estimatedHours": 4,
+      "tags": [],
+      "createdAt": "2025-11-16T01:59:52.857Z",
+      "updatedAt": "2025-11-16T01:59:52.857Z"
+    },
+    {
+      "@id": "task:1763258401400",
+      "@type": "Task",
+      "title": "Page: Task list with TanStackTable",
+      "description": "Create pages/tasks/index.vue with UiTanStackTable showing all tasks. Features: sorting, filtering by status/priority/assignee, search, row selection for bulk ops, virtual scrolling for 1155+ tasks",
+      "status": "todo",
+      "priority": "high",
+      "estimatedHours": 6,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:01.400Z",
+      "updatedAt": "2025-11-16T02:00:01.400Z"
+    },
+    {
+      "@id": "task:1763258409045",
+      "@type": "Task",
+      "title": "Page: Task details panel with Sheet",
+      "description": "Create pages/tasks/[id].vue using UiSheet for slide-out panel. Show all task metadata, time sessions with Timeline, related notes, dependencies graph, edit actions",
+      "status": "todo",
+      "priority": "high",
+      "estimatedHours": 5,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:09.045Z",
+      "updatedAt": "2025-11-16T02:00:09.045Z"
+    },
+    {
+      "@id": "task:1763258417393",
+      "@type": "Task",
+      "title": "Component: Timer widget with floating card",
+      "description": "Create components/TimerWidget.vue as fixed bottom-right card. Start/stop/pause controls, live elapsed time display, auto-log to task on stop. Use VueUse useInterval for timing",
+      "status": "todo",
+      "priority": "medium",
+      "estimatedHours": 4,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:17.393Z",
+      "updatedAt": "2025-11-16T02:00:17.393Z"
+    },
+    {
+      "@id": "task:1763258425384",
+      "@type": "Task",
+      "title": "Page: Graph visualization with Cytoscape",
+      "description": "Create pages/graph.vue with interactive graph using Cytoscape.js. Show tasks, people, notes as nodes with relationships. Layout controls (force/tree/circular), zoom/pan, click to view details in popover, filter by node type",
+      "status": "todo",
+      "priority": "medium",
+      "estimatedHours": 8,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:25.384Z",
+      "updatedAt": "2025-11-16T02:00:25.384Z"
+    },
+    {
+      "@id": "task:1763258432934",
+      "@type": "Task",
+      "title": "Component: Command palette (Cmd+K)",
+      "description": "Add UiCommand component with Cmd+K trigger using useMagicKeys. Quick actions: create task, start timer, navigate to task by search, filter tasks. Show recent tasks for quick access",
+      "status": "todo",
+      "priority": "medium",
+      "estimatedHours": 3,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:32.934Z",
+      "updatedAt": "2025-11-16T02:00:32.934Z"
+    },
+    {
+      "@id": "task:1763258439902",
+      "@type": "Task",
+      "title": "Feature: Real-time graph sync",
+      "description": "Implement composables/useGraphSync.ts with file watching or polling. Auto-refresh tasks when parent graph.jsonld changes. Show toast notification on updates",
+      "status": "todo",
+      "priority": "medium",
+      "estimatedHours": 3,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:39.902Z",
+      "updatedAt": "2025-11-16T02:00:39.902Z"
+    },
+    {
+      "@id": "task:1763258448176",
+      "@type": "Task",
+      "title": "Setup: Type definitions for graph entities",
+      "description": "Create types/graph.ts with Task, Note, Person, Milestone interfaces matching parent graph schema. Export for use throughout app",
+      "status": "todo",
+      "priority": "high",
+      "estimatedHours": 1,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:48.176Z",
+      "updatedAt": "2025-11-16T02:00:48.176Z"
+    },
+    {
+      "@id": "task:1763258455038",
+      "@type": "Task",
+      "title": "Page: Settings and preferences",
+      "description": "Create pages/settings.vue with graph display preferences, default assignee, theme toggle, backup management, export options",
+      "status": "todo",
+      "priority": "low",
+      "estimatedHours": 2,
+      "tags": [],
+      "createdAt": "2025-11-16T02:00:55.038Z",
+      "updatedAt": "2025-11-16T02:00:55.038Z"
+    },
+    {
+      "@id": "task:1763258462478",
+      "@type": "Task",
+      "title": "Deploy: Build configuration and optimization",
+      "description": "Configure nuxt.config.ts for production build. Setup static generation, bundle optimization, lazy loading for graph viz libraries",
+      "status": "todo",
+      "priority": "low",
+      "estimatedHours": 2,
+      "tags": [],
+      "createdAt": "2025-11-16T02:01:02.478Z",
+      "updatedAt": "2025-11-16T02:01:02.478Z"
+    },
+    {
+      "@id": "task:1763258469613",
+      "@type": "Task",
+      "title": "Docs: README with setup and architecture",
+      "description": "Update README.md with project overview, tech stack, development setup, API structure, component organization, deployment instructions",
+      "status": "todo",
+      "priority": "medium",
+      "estimatedHours": 1,
+      "tags": [],
+      "createdAt": "2025-11-16T02:01:09.613Z",
+      "updatedAt": "2025-11-16T02:01:09.613Z"
+    }
+  ]
+}

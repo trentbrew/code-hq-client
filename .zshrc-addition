@@ -1,0 +1,9 @@
+# Fix "too many open files" error for Node.js development
+# Add this to your ~/.zshrc or ~/.bashrc
+
+# Increase file descriptor limits for current shell
+ulimit -n 10240
+
+# Alternative: Set in /etc/security/limits.conf (requires sudo)
+# * soft nofile 10240
+# * hard nofile 65536
